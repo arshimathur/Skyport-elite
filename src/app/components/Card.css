@@ -1,0 +1,32 @@
+.card {
+    background: linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.08));
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius-lg);
+    backdrop-filter: blur(var(--blur));
+    box-shadow: var(--shadow);
+    padding: 16px;
+  }
+  
+  .card__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  
+  .card__title {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+  }
+  
+  .card__right {
+    opacity: 0.9;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+  
+  .card__body {
+    width: 100%;
+  }
+  

@@ -1,0 +1,17 @@
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .2px;
+    border: 1px solid transparent;
+  }
+  
+  .pill--green  { background: rgba(124,217,146,.15); color: #89ffb0; border-color: rgba(124,217,146,.35); }
+  .pill--amber  { background: rgba(255,204,102,.15); color: #ffd88a; border-color: rgba(255,204,102,.35); }
+  .pill--blue   { background: rgba(77,184,255,.15);  color: #a8dcff; border-color: rgba(77,184,255,.35); }
+  .pill--red    { background: rgba(255,105,97,.15);  color: #ffb3ae; border-color: rgba(255,105,97,.35); }
+  

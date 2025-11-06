@@ -1,0 +1,47 @@
+:root{
+  --topbar-h: 64px;
+}
+
+.topbar{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--topbar-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px;
+  background: linear-gradient(180deg,#061226,#0b1b39 70%);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.brand{ display:flex; align-items:center; gap:10px; }
+.brand__icon{ font-size: 22px; }
+.brand__text{ line-height: 1.1; }
+.brand__title{
+  font-weight: 700;
+  letter-spacing: .2px;
+  color: #ffffff; /* <-- makes main name white */
+}
+
+.brand__subtitle{
+  font-size: 11px;
+  color: #9ab4e1;
+  opacity: .9;
+}
+
+.system{
+  display:flex; align-items:center; gap:8px;
+  color:#8ef0a6; font-weight:600; font-size:14px;
+}
+.dot{ width:10px; height:10px; border-radius:50%; background:#00e676; display:inline-block; box-shadow:0 0 10px #00e676; }
+
+.widgets{ display:flex; align-items:center; gap:14px; color:#e8efff; }
+.widget{ font-size:14px; }
+.widget .muted{ color:#9ab4e1; }
+.radar{
+  padding:6px 10px; border-radius:10px;
+  background: rgba(77,184,255,.14);
+  border:1px solid rgba(77,184,255,.35);
+  font-weight:600;
+}

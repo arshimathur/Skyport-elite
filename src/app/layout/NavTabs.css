@@ -1,0 +1,50 @@
+:root{
+  --nav-h: 50px;
+  --tab-bg: rgba(255,255,255,0.06);
+  --tab-bg-active: linear-gradient(90deg,#4db8ff,#a37bff);
+}
+
+.navtabs{
+  position: sticky;
+  top: var(--topbar-h);
+  z-index: 40;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  background: #0c1e3f;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.nav__inner{
+  width: 100%;
+  padding: 0 22px;
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+}
+
+/* tab pill */
+.tab{
+  text-decoration: none;
+  color: #9ab4e1;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: transparent;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  transition: .2s ease;
+}
+
+.tab:hover{
+  background: var(--tab-bg);
+  color: #e8efff;
+  border-color: rgba(255,255,255,0.1);
+}
+
+.tab.active{
+  background: var(--tab-bg-active);
+  color: #001018;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(77,184,255,.25);
+  border: 0;
+}

@@ -1,0 +1,18 @@
+.modal__backdrop {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,.45);
+    display: grid; place-items: center;
+    z-index: 50;
+  }
+  .modal__content {
+    width: min(720px, 92vw);
+    padding: 18px;
+  }
+  .modal__head {
+    display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;
+  }
+  .modal__x {
+    background: transparent; border: 0; font-size: 20px; color: var(--text-light); cursor: pointer;
+  }
+  .modal__body { padding-top: 6px; }
+  

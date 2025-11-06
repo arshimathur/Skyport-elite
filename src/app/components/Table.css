@@ -1,0 +1,39 @@
+.table__wrap {
+    overflow: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 680px;
+    color: #e9f1ff;
+    background: rgba(255,255,255,0.04);
+  }
+  
+  .table thead th {
+    text-align: left;
+    font-size: 12px;
+    letter-spacing: .4px;
+    color: var(--text-muted);
+    padding: 12px 14px;
+    background: rgba(255,255,255,0.04);
+  }
+  
+  .table tbody td {
+    padding: 12px 14px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  
+  .table tbody tr:hover {
+    background: rgba(77,184,255,0.06);
+  }
+  .table {
+    background: rgba(255,255,255,0.04);
+    color: #e8efff;
+  }
+  .table tbody tr:hover {
+    background: rgba(77,184,255,0.08);
+  }
+  
